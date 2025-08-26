@@ -1,0 +1,12 @@
+{
+    "name": "viraweb/fastbuild",
+    "description": "An api manager to create api fast and easy",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Mehrdad Kalateh Arabi"
+        }
+    ],
+    "require": {}
+}

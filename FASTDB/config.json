@@ -1,0 +1,10 @@
+{
+    "connection" : 
+        {
+            "host" : "localhost",
+            "username" : "mehrdad",
+            "password" : "1383",
+            "dbname" : "fastbuild",
+            "charset" : "utf8"
+        }
+}
